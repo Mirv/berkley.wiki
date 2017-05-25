@@ -24,3 +24,7 @@ Agile Ventures Pair Programming on Air to make it easy to record pairing session
 
 ---
 nano - ^x , ^g (menu), ^o (output)
+
+---
+
+http://gitimmersion.com/lab_14.html
