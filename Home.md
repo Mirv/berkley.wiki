@@ -26,5 +26,9 @@ Agile Ventures Pair Programming on Air to make it easy to record pairing session
 nano - ^x , ^g (menu), ^o (output)
 
 ---
-
+Homework
+#3 -- https://github.com/saasbook/hw-rails-intro
+#4 -- https://github.com/saasbook/hw-bdd-cucumber
+#5 -- https://github.com/saasbook/hw-acceptance-unit-test-cycle
+---
 http://gitimmersion.com/lab_14.html
